@@ -1,0 +1,95 @@
+/* AdminSignup.css */
+
+/* Keyframes for fade-in slide effect */
+@keyframes fadeInSlide {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Container setup */
+.admin-signup-container {
+  min-height: 100vh;
+  background-color: #0d1b2a; /* Rich Black */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeInSlide 1.2s ease;
+  padding: 20px;
+}
+
+/* Form styling */
+.admin-signup-form {
+  background-color: #1b263b; /* Oxford Blue */
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  animation: fadeInSlide 1s ease forwards;
+}
+
+/* Title */
+.admin-signup-title {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #e0e1dd; /* Platinum */
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Input fields */
+.admin-signup-input,
+.admin-signup-file {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #e0e1dd;
+  background-color: #415a77; /* Yinmn Blue */
+  transition: 0.3s ease;
+  outline: none;
+}
+
+.admin-signup-input::placeholder {
+  color: #e0e1dd;
+  opacity: 0.85;
+}
+
+.admin-signup-input:focus {
+  background-color: #4f6b8e;
+  transform: scale(1.02);
+}
+
+/* File input styling */
+.admin-signup-file {
+  background-color: #778da9; /* Silver Lake Blue */
+  cursor: pointer;
+}
+
+/* Submit button */
+.admin-signup-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #e0e1dd; /* Platinum */
+  color: #0d1b2a; /* Rich Black text */
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.admin-signup-button:hover {
+  background-color: #ffffff;
+  transform: scale(1.05);
+  color: #1b263b;
+}

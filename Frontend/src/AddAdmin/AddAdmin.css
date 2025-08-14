@@ -1,0 +1,113 @@
+/* Main container for full screen centering */
+.add-admin-container-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #0d1b2a; /* Rich Black */
+  padding: 40px 20px;
+}
+
+/* Card-style container */
+.add-admin-container {
+  background-color: #1b263b; /* Oxford Blue */
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  color: #e0e1dd; /* Platinum */
+  animation: fadeInSlide 0.8s ease-in-out;
+}
+
+/* Title styling */
+.add-admin-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #e0e1dd;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Form layout */
+.add-admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Labels */
+.add-admin-label {
+  font-weight: 500;
+  color: #e0e1dd;
+}
+
+/* Inputs */
+.add-admin-input {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  background-color: #415a77; /* Yinmn Blue */
+  color: #e0e1dd;
+  font-size: 1rem;
+  outline: none;
+  transition: background 0.3s ease;
+}
+
+.add-admin-input::placeholder {
+  color: #e0e1ddaa;
+}
+
+.add-admin-input:focus {
+  background-color: #4f6d94;
+}
+
+/* Submit button */
+.add-admin-button {
+  padding: 14px;
+  background-color: #778da9; /* Silver Lake Blue */
+  color: #0d1b2a;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-admin-button:hover {
+  background-color: #a4bcd5;
+  transform: scale(1.03);
+}
+
+/* Message text */
+.add-admin-message {
+  margin-top: 20px;
+  text-align: center;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+/* Animations */
+@keyframes fadeInSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .add-admin-container {
+    padding: 30px 20px;
+  }
+
+  .add-admin-title {
+    font-size: 1.6rem;
+  }
+}

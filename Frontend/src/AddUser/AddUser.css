@@ -1,0 +1,97 @@
+/* Key animation for fade-in and slide effect */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Main wrapper for center alignment */
+.add-user-container-main {
+  min-height: 100vh;
+  background-color: #0d1b2a; /* Rich Black */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  animation: fadeSlideIn 1s ease;
+}
+
+/* Form container */
+.add-user-container {
+  background-color: #1b263b; /* Oxford Blue */
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  max-width: 450px;
+  width: 100%;
+  animation: fadeSlideIn 1s ease;
+}
+
+/* Heading */
+.add-user-title {
+  font-size: 2rem;
+  color: #e0e1dd; /* Platinum */
+  text-align: center;
+  margin-bottom: 25px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Form inputs */
+.add-user-input {
+  width: 100%;
+  padding: 12px 16px;
+  margin-bottom: 15px;
+  background-color: #415a77; /* Yinmn Blue */
+  color: #e0e1dd;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  outline: none;
+}
+
+.add-user-input::placeholder {
+  color: #e0e1dd;
+  opacity: 0.85;
+}
+
+.add-user-input:focus {
+  background-color: #4e6b90;
+  transform: scale(1.02);
+}
+
+/* Submit button */
+.add-user-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #e0e1dd; /* Platinum */
+  color: #0d1b2a; /* Rich Black text */
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-user-button:hover {
+  background-color: #ffffff;
+  color: #1b263b;
+  transform: scale(1.05);
+}
+
+/* Success or error message */
+.add-user-message {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.95rem;
+  color: #e0e1dd;
+  background-color: rgba(65, 90, 119, 0.7);
+  padding: 10px;
+  border-radius: 8px;
+}

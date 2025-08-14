@@ -1,0 +1,121 @@
+/* Key animation for fade effect */
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Wrapper */
+.adminhome-wrapper {
+  background-color: #0d1b2a;
+  color: #e0e1dd;
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: 'Poppins', sans-serif;
+  animation: fadeSlide 1s ease;
+}
+
+/* Error Message */
+.adminhome-error {
+  text-align: center;
+  margin-top: 100px;
+  color: #ff6b6b;
+  font-size: 1.5rem;
+}
+
+/* Top Buttons */
+.adminhome-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.adminhome-btn {
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.adminhome-btn.update {
+  background-color: #415a77;
+  color: #e0e1dd;
+}
+
+.adminhome-btn.logout {
+  background-color: #e0e1dd;
+  color: #0d1b2a;
+}
+
+.adminhome-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Title */
+.adminhome-title {
+  font-size: 2.5rem;
+  text-align: center;
+  color: #e0e1dd;
+  margin-bottom: 40px;
+}
+
+/* Profile */
+.adminhome-profile {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.adminhome-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #778da9;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.adminhome-name {
+  font-size: 1.5rem;
+  margin-top: 15px;
+  color: #e0e1dd;
+}
+
+/* Dashboard Boxes */
+.adminhome-dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.dashboard-box {
+  background-color: #1b263b;
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  color: #e0e1dd;
+  font-weight: bold;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.dashboard-box:hover {
+  background-color: #415a77;
+  transform: translateY(-8px);
+}
+
+.dashboard-box h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}

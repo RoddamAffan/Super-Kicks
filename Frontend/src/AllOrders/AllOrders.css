@@ -1,0 +1,68 @@
+.allorders-container {
+  padding: 30px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #e0e1dd;
+  min-height: 100vh;
+}
+
+.allorders-container h2 {
+  text-align: center;
+  color: #0d1b2a;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.order-card {
+  background-color: #fff;
+  border-left: 6px solid #415a77;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  padding: 20px 25px;
+  margin-bottom: 25px;
+  transition: 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.order-card h3 {
+  color: #1b263b;
+  margin-bottom: 8px;
+}
+
+.order-card p {
+  color: #415a77;
+  margin: 4px 0;
+  font-size: 15px;
+}
+
+.order-card h4 {
+  color: #0d1b2a;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.order-card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.order-card th,
+.order-card td {
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+}
+
+.order-card th {
+  background-color: #778da9;
+  color: white;
+}
+
+.order-card tbody tr:nth-child(even) {
+  background-color: #f4f4f4;
+}

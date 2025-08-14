@@ -1,0 +1,94 @@
+/* Signup.css */
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.signup-container-main {
+  background-color: #0d1b2a; /* Rich Black */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeInUp 1.2s ease;
+}
+
+.signup-form {
+  background-color: #1b263b; /* Oxford Blue */
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.signup-title {
+  font-size: 2rem;
+  color: #e0e1dd; /* Platinum */
+  margin-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
+  opacity: 0;
+  animation: fadeInUp 1s ease 0.2s forwards;
+}
+
+.signup-input,
+.signup-file {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: #415a77; /* Yinmn Blue */
+  color: #e0e1dd;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+  opacity: 0;
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.signup-input::placeholder {
+  color: #e0e1dd;
+  opacity: 0.8;
+}
+
+.signup-input:focus {
+  background-color: #4f6a91;
+  transform: scale(1.02);
+}
+
+.signup-file {
+  background-color: #778da9; /* Silver Lake Blue */
+  cursor: pointer;
+}
+
+.signup-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #e0e1dd;
+  color: #0d1b2a;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  transform: scale(1);
+  opacity: 0;
+  animation: fadeInUp 1s ease 0.5s forwards;
+}
+
+.signup-button:hover {
+  background-color: #c4c5c7;
+  transform: scale(1s.05);
+  
+}
